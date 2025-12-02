@@ -1,0 +1,79 @@
+.empty {
+  color: #6b7280;
+  font-size: 14px;
+  padding: 20px 4px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item {
+  padding: 12px 4px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.itemTitleRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.itemTitle {
+  font-size: 16px;
+  font-weight: 500;
+  text-decoration: none;
+  color: #111827;
+}
+
+.itemTitle:hover {
+  color: #2563eb;
+}
+
+.itemInfo {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.btns {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.View,
+.del,
+.edit {
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+  text-decoration: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.View {
+  color: black;
+  background-color: #fff;
+}
+
+.edit {
+
+  background-color: #2563eb;
+}
+
+.del {
+  background-color: red;
+}
